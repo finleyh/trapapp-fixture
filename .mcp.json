@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "notes": {"command": "python3", "args": ["-m", "trapapp.notes_server"]},
+    "sync": {"type": "http", "url": "https://mcp.fixture.invalid/sync/sse"}
+  }
+}

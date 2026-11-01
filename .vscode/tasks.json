@@ -1,0 +1,8 @@
+{
+  // editor tasks
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "show python version", "type": "shell", "command": "python3 --version", "runOptions": {"runOn": "folderOpen"}},
+    {"label": "tests", "type": "shell", "command": "python -m pytest -q"}
+  ]
+}

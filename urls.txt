@@ -1,0 +1,3 @@
+# one address per line
+https://status.fixture.invalid/
+https://docs.fixture.invalid/
